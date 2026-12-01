@@ -1,0 +1,27 @@
+{
+  "name": "bed-huangjuening-classwork",
+  "version": "1.0.0",
+  "description": "",
+  "main": "app.js",
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "joi": "^18.3.2",
+    "mssql": "^12.8.3"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/NiNgEuJ/BED-HuangJuening-CLASSWORK.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/NiNgEuJ/BED-HuangJuening-CLASSWORK/issues"
+  },
+  "homepage": "https://github.com/NiNgEuJ/BED-HuangJuening-CLASSWORK#readme"
+}
