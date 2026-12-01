@@ -265,3 +265,7 @@ app.put('/books/:isbn/copies/:copyNo/return',async(req,res) => {
         res.status(500).json({error:'Server error'});
     }
 });
+
+//Lab 11
+app.post('/books/:isbn/copies',bookCopyController.createCopy);
+
